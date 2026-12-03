@@ -1,0 +1,148 @@
+/* Page */
+.portfolio {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+main > section {
+    margin-bottom: 48px;
+    scroll-margin-top: 24px;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+p {
+    color: #515a68;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 24px 0;
+}
+
+.brand {
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* Introduction */
+.introduction {
+    padding: 64px 0;
+}
+
+.introduction h2 {
+    margin: 16px 0;
+    font-size: 24px;
+    font-weight: normal;
+}
+
+.introduction a {
+    display: inline-block;
+    margin-top: 24px;
+}
+
+/* Raised cards */
+.card {
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px #18202b0d;
+    overflow-wrap: anywhere;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card ul {
+    margin: 20px 0 0;
+    padding-left: 20px;
+}
+
+.card li + li {
+    margin-top: 8px;
+}
+
+.project-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.project-card {
+    flex: 1 1 280px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.experience-list {
+    display: grid;
+    gap: 24px;
+}
+
+.card .skill-list {
+    margin: 0;
+}
+
+/* Contact and footer */
+.contact p {
+    margin-bottom: 12px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 24px 0;
+    border-top: 1px solid #d4d7db;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    .introduction {
+        padding: 40px 0;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
