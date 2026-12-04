@@ -36,7 +36,7 @@ export default function App() {
             <main>
                 <header id="about" className="introduction">
                     <h1>Justin Meiners</h1>
-                    <h2>[Role or area of interest]</h2>
+                    <h2>SWE</h2>
                     <p>[Short introduction]</p>
                     <a href="#projects">View my projects</a>
                 </header>
